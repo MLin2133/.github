@@ -1,7 +1,0 @@
-# Zeigt den "Sponsor"-Button automatisch in allen deinen Repositories an.
-# Entferne das '#' vor der Plattform, die du nutzen möchtest, und trage deinen Namen ein:
-
-# ko_fi: dein_kofi_name
-# buy_me_a_coffee: dein_bmac_name
-# custom: ['https://paypal.me']
-github: MLin2133
