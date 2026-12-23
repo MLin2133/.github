@@ -3,7 +3,7 @@ name: "💡 Idee / Verbesserungsvorschlag (Feature Request)"
 about: "Schlage eine neue Funktion, ein weiteres Gehäuse-Teil oder eine Verbesserung vor"
 title: "[IDEE] "
 labels: "enhancement"
-assignees: "''"
+assignees: ''
 ---
 
 ## 🛠️ Betroffenes Projekt
