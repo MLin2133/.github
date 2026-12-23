@@ -1,6 +1,6 @@
 ---
 name: "🐞 Fehler melden (Bug Report)"
-about: Melde einen Fehler im Code, im Web-Dashboard oder im Schaltplan
+about: "Melde einen Fehler im Code, im Web-Dashboard oder im Schaltplan"
 title: "[BUG] "
 labels: bug
 assignees: ''
